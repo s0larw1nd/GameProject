@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd3daa4be8ff7441b493cb2a462df3c, type: 3}
+  m_Name: "\u0414\u043E\u0431\u043E\u0440"
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  <Description>k__BackingField: "\u0412\u043E\u0437\u044C\u043C\u0438\u0442\u0435
+    2 \u043A\u0430\u0440\u0442\u044B"
+  <Mana>k__BackingField: 1
+  <Image>k__BackingField: {fileID: 485823971, guid: 080cb6d98b00c2645b2c41df5f69bc78, type: 3}
+  <ManualTargetEffect>k__BackingField:
+    rid: -2
+  <OtherEffects>k__BackingField:
+  - <TargetMode>k__BackingField:
+      rid: 3529731706700431436
+    <Effect>k__BackingField:
+      rid: 3529731706700431437
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3529731706700431436
+      type: {class: NoTM, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 3529731706700431437
+      type: {class: DrawCardsEffect, ns: , asm: Assembly-CSharp}
+      data:
+        drawAmount: 2

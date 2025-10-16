@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edd3daa4be8ff7441b493cb2a462df3c, type: 3}
+  m_Name: "\u0412\u0437\u0440\u044B\u0432"
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  <Description>k__BackingField: "\u041D\u0430\u043D\u0435\u0441\u0438\u0442\u0435
+    10 \u0443\u0440\u043E\u043D\u0430 \u0432\u0441\u0435\u043C \u0432\u0440\u0430\u0433\u0430\u043C"
+  <Mana>k__BackingField: 1
+  <Image>k__BackingField: {fileID: -1611920951, guid: 080cb6d98b00c2645b2c41df5f69bc78, type: 3}
+  <ManualTargetEffect>k__BackingField:
+    rid: -2
+  <OtherEffects>k__BackingField:
+  - <TargetMode>k__BackingField:
+      rid: 3529731706700431439
+    <Effect>k__BackingField:
+      rid: 3529731706700431438
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 3529731706700431438
+      type: {class: DealDamageEffect, ns: , asm: Assembly-CSharp}
+      data:
+        damageAmount: 10
+    - rid: 3529731706700431439
+      type: {class: AllEnemiesTM, ns: , asm: Assembly-CSharp}
+      data: 
